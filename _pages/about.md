@@ -1,9 +1,11 @@
 ---
 layout: archive
 permalink: /
-title: "Junteng Liu"
+title:
 author_profile: false
 ---
+
+# Junteng Liu
 
 I am a first-year PhD candidate at the HKUST NLP Group. My research focuses on natural language processing and machine learning.
 
